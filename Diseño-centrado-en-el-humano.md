@@ -1,0 +1,1 @@
+En esta sección se detallan procesos de estrategia, experiencia de usuario (UX) y diseño visual.
