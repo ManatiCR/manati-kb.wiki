@@ -1,5 +1,5 @@
 En este wiki:
-* [[Inicio]]
+* [Inicio](Home)
 * Espacio de trabajo
 * Diseño centrado en el humano
 * Desarrollo
