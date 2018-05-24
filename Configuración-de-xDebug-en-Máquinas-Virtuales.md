@@ -10,5 +10,5 @@ xdebug.remote_port=9000
 xdebug.idekey=xdebug.atom
 xdebug.remote_autostart=true
 xdebug.remote_connect_back=1
-xdebug.max_nesting_level=15
+xdebug.max_nesting_level=150
 ```
