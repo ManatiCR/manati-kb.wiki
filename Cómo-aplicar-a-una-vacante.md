@@ -17,4 +17,4 @@ Adjuntar:
 
 - (Sólo para vacantes de desarrolladores) Ejemplos de código que hayás hecho recientemente del cual te sintás orgulloso. Esto nos servirá para iniciar una conversación en una eventual entrevista. Sentite libre de ofuscar lo que sea necesario si hay información que no podés compartir
 
-Una vez enviado el correo, te contestaremos en las próximas 72 horas con información de aproximadamente cuándo te daremos la próxima respuesta.
+Una vez enviado el correo, te contestaremos en las próximas 48 horas con información de aproximadamente cuándo te daremos la próxima respuesta.
