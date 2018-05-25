@@ -1,8 +1,8 @@
 En este wiki:
-* [Inicio](Home)
+* [Inicio](Inicio)
 * Espacio de trabajo
 * Diseño centrado en el humano
-* Desarrollo
+* [Desarrollo] (Desarrollo)
 * Puesta en marcha
 * Scrum
 * Procesos
