@@ -13,6 +13,7 @@
   - Tipo de contratación (mid-time, full time)
   - Proceso de contratación (al menos un enlace a la documentación para que los oferentes lo conozcan)
   - Breve descripción de Manatí y Job Perks (Beneficios)
+  - Rango salarial
 
 Para aplicar a una vacante, se le pide a los oferentes lo siguiente (esto debe indicarse en la publicación de la vacante):
   - Curriculum
