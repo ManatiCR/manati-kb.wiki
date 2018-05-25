@@ -3,7 +3,6 @@
 - [Aplicar a una vacante](Cómo-aplicar-a-una-vacante)
 - [Línea de tiempo de contratación](Línea-de-tiempo-de-contratacion)
 - [Llamada inicial](Llamada-inicial)
-- [Movimiento de los candidatos en el proceso](Movimiento-de-los-candidatos-en-el-proceso)
 - [Entrevista](Entrevista)
 - [Rechazando un candidatos](Rechanzando-un-candidato)
 - [Revisión de las referencias](Revisión-de-las-referencias)
