@@ -83,4 +83,12 @@ Creemos que el talento humano es el recurso más valioso que poseemos; por ende,
 
 ## Proceso de contratación
 
-Nos encanta el software y el conocimiento libres
+Nos encanta el software y el conocimiento libres; tanto así, que nuestro proceso de contratación está documentado: https://github.com/ManatiCR/manati-kb/wiki/contrataci%C3%B3n
+
+## Rango salarial
+
+Entre $XXXX y $XXXX dependiendo de la experiencia.
+
+## ¿Cómo aplicar?
+
+Por favor leé el siguiente documento: https://github.com/ManatiCR/manati-kb/wiki/C%C3%B3mo-aplicar-a-una-vacante
