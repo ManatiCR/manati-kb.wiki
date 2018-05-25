@@ -9,3 +9,5 @@ Ejemplos de preguntas podrían ser:
 - ¿Cuál es tu experiencia con X? (Las habilidades solicitadas en la descripción de la vacante)
 - ¿Cuánto tiempo necesitarías para poder iniciar a trabajar con Manatí en caso de ser contratado?
 - ¿Cuál es tu expectativa salarial?
+
+Cada miembro de Manatí tomará notas de las respuestas a estas preguntas
