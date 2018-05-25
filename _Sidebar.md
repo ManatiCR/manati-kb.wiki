@@ -1,10 +1,10 @@
 En este wiki:
 * [Inicio](Home)
-* Espacio de trabajo
-* Diseño centrado en el humano
+* [Espacio de trabajo](Espacio-de-trabajo)
+* [Diseño centrado en el humano](Diseno)
 * [Desarrollo](Desarrollo)
-* Puesta en marcha
-* Scrum
-* Procesos
-* Lucky7
-* Comunicación
+* [Puesta en marcha](Puesta-en-marcha)
+* [Scrum](Scrum)
+* [Procesos](Procesos)
+* [Lucky7](Lucky7)
+* [Comunicación](Comunicacion)
