@@ -8,4 +8,4 @@ Consideramos importante aprender de las cosas que les han funcionado a otros. Es
 - https://m.signalvnoise.com/hiring-a-programmer-ditch-the-coding-interview-and-get-back-to-basics-f5c43e369eaf
 - https://signalvnoise.com/posts/3071-why-we-dont-hire-programmers-based-on-puzzles-api-quizzes-math-riddles-or-other-parlor-tricks
 - https://m.signalvnoise.com/looking-for-a-new-job-dont-be-boring-95d82277023b
-- 
+- https://basecamp.com/books/Getting%20Real.pdf
