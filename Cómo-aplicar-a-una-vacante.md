@@ -1,0 +1,15 @@
+Una vez que has decidido que te interesa aplicar a una vacante; debés enviar un correo con la información solicitada a info@estudiomanati.com 
+
+Asunto del correo: Aplicación a la vacante <título-de-vacante>
+
+Cuerpo del correo:
+- Datos personales básicos (nombre, número de cédula)
+- Enlaces a blogs o sitios personales, redes sociales, perfiles de Github, Drupal.org y cualquier otro que querás compartir
+- En 150 caracteres o menos contanos qué te hace único. Por favor sé creativo y tratá de contarnos algo que definitivamente llame nuestra atención.
+
+Adjuntar:
+- Curriculum (también podría ser un link si así lo preferís)
+- Cover Letter (debés incluir: ¿por qué querés trabajar en Manatí?, ¿qué te motiva?)
+- (Sólo para vacantes de desarrolladores) Ejemplos de código que hayás hecho recientemente del cual te sintás orgulloso. Esto nos servirá para iniciar una conversación en una eventual entrevista. Sentite libre de ofuscar lo que sea necesario si hay información que no podés compartir
+
+Una vez enviado el correo, te contestaremos en las próximas 72 horas con información de aproximadamente cuándo te daremos la próxima respuesta.
