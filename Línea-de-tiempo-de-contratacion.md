@@ -1,4 +1,4 @@
-Lo normal es que un candidato podría esperar entre 3 y 4 días entre cada etapa del proceso; sin embargo, podrían haber esperas un poco más largas. El candidato puede contactar a info@estudiomanati.com en cualquier momento que lo desee para conocer el estado de su aplicación.
+Lo normal es que un candidato podría esperar entre 3 y 4 días entre cada etapa del proceso; sin embargo, podrían haber esperas un poco más largas. El candidato puede contactar a reclutamiento@estudiomanati.com en cualquier momento que lo desee para conocer el estado de su aplicación.
 
 A continuación se describen las etapas del proceso de contratación. Es importante mencionar que un candidato podría ser rechazado en cualquiera de las etapas; pero siempre se le debe informar que fue rechazado. También se provee feedback en caso de que lo solicite.
 
