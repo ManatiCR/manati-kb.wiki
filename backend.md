@@ -6,7 +6,7 @@ Acá debe ir documentada toda la magia y brujería de backend aprendida  durante
 
 ## Contenidos
 
-- [Configuración de xDebug en Máquinas Virtuales](Configuración de xDebug en Máquinas Virtuales)
-- [Creación de dominios como subcarpetas de a2hosting](Creación de dominios como subcarpetas de a2hosting)
+- [Configuración de xDebug en Máquinas Virtuales](Configuración-de-xDebug-en-Máquinas-Virtuales)
+- [Creación de dominios como subcarpetas de a2hosting](Creación-de-dominios-como-subcarpetas-de-a2hosting)
 
 FALTA MIGRAR!!!
