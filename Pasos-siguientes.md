@@ -1,0 +1,20 @@
+Una vez decidido en Manatí quien (o quienes) son el fit ideal para el equipo; se le debe realizar a cada persona una oferta de trabajo donde se especifiquen las condiciones del mismo y el salario.
+
+Además, se le debe indicar, que previo a formalizar el contrato, tendrá 20 ó 40 horas pagadas a prueba con la empresa para realizar un pequeño proyecto. Al iniciar esto, se le debe dar acceso al Slack de la empresa y los recursos necesarios para que pueda comunicarse con cualquier miembro del equipo que necesite.
+
+Este proyecto varía de acuerdo con el rol que se esté contratando, pero un ejemplo podría ser:
+- Generar un proyecto con humpback
+- Crear un tipo de contenido Blog con un listado de campos
+- Configurar el despliegue del tipo de contenido
+- Crear un tipo de contenido Subscripción al blog (Campos: Nombre, Email)
+- Crear un formulario con los campos Nombre, Email. El submit debe crear un nodo de tipo Subscripción al blog
+- Crear un bloque donde se imprima el formulario. 
+- Colocar este bloque en el tipo de contenido blog.
+
+Esta persona será el único miembro de este proyecto, pero podrá contactar a las personas que considere necesarias para obtener la información o ayuda que necesite. Cada persona del equipo que sea contactada, deberá proveer una pequeña evaluación del candidato.
+
+Al finalizar el mini-proyecto, se le pedirá al candidato que le muestre el resultado en una llamada y que haga un pequeño resumen del proyecto donde indique al menos lo siguiente:
+- Proceso de diseño de la solución
+- Proceso de implementación de la solución
+- Dificultades y retos del problema
+- Posibles puntos de mejora del proyecto
