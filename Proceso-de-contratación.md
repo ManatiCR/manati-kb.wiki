@@ -4,7 +4,7 @@
 - [Línea de tiempo de contratación](Línea-de-tiempo-de-contratacion)
 - [Llamada inicial](Llamada-inicial)
 - [Entrevista](Entrevista)
-- [Rechazando un candidatos](Rechanzando-un-candidato)
+- [Rechazando un candidato](Rechanzando-un-candidato)
 - [Revisión de las referencias](Revisión-de-las-referencias)
 - [Pasos siguientes](Pasos-siguientes)
 
