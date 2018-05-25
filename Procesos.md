@@ -6,3 +6,4 @@
 - [Manejando Pull Requests](manejando-prs)
 - [Manejo de contraseñas](manejo-contrasenas)
 - [Política de cifrado](politica-cifrado)
+- [Contratación](contratacion)
