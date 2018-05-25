@@ -7,3 +7,5 @@ Ejemplos de preguntas podrían ser:
 - ¿Qué estás buscando en tu próximo trabajo?
 - ¿Por qué llegaste y por qué te fuiste de tus últimos 2 ó 3 trabajos?
 - ¿Cuál es tu experiencia con X? (Las habilidades solicitadas en la descripción de la vacante)
+- ¿Cuánto tiempo necesitarías para poder iniciar a trabajar con Manatí en caso de ser contratado?
+- ¿Cuál es tu expectativa salarial?
