@@ -18,3 +18,6 @@ Al finalizar el mini-proyecto, se le pedirá al candidato que le muestre el resu
 - Proceso de implementación de la solución
 - Dificultades y retos del problema
 - Posibles puntos de mejora del proyecto
+
+
+Este último paso (mini-proyecto) se hace solamente con los candidatos que ya estarían listos para ingresar al equipo. Si después del proceso uno de los candidatos no se considera un fit para el equipo, se debe continuar con el siguiente en la lista (en caso de que haya).
