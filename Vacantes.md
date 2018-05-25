@@ -15,12 +15,6 @@
   - Breve descripción de Manatí y Job Perks (Beneficios)
   - Rango salarial
 
-Para aplicar a una vacante, se le pide a los oferentes lo siguiente (esto debe indicarse en la publicación de la vacante):
-  - Curriculum
-  - Cover Letter (por favor incluir: ¿por qué quiere trabajar en Manatí? ¿Qué le motiva?)
-  - En 150 caracteres (o menos) debe contarnos qué lo hace único. Ser creativo.
-  - Ejemplos de código reciente del que se sienta orgulloso(cuando es un puesto técnico). Puede ser un trozo de código (si es necesario ofuscarlo no hay problema). Idealmente enlaces a perfiles o contribuciones en Drupal.org o Github. Este código servirá como inicio de conversación en una eventual entrevista.
-
 2) Una vez lista la descripción de la vacante; esta se debe publicar en el sitio de Manatí, en redes sociales (Facebook, Twitter, Instagram, LinkedIn) y en cualquier otro medio que se considere conveniente (StackOverflow, Drupal Jobs, algún servicio de recruiting, etc)
 3) Se le solicita al equipo que comparta la información y que de ser posible refieran gente
 
