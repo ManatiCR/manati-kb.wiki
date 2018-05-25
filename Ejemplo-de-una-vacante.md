@@ -35,6 +35,17 @@ Buscamos personas a las que les guste el código elegante, eficiente, modular; l
 - Pasión por el Open Source, interés en comunidades y compartir el conocimiento adquirido al equipo y en eventos.
 - Que hayás trabajado con metodologías Agile como Scrum.
 
+## Proceso de contratación
+
+Nos encanta el software y el conocimiento libres; tanto así, que nuestro proceso de contratación está documentado: https://github.com/ManatiCR/manati-kb/wiki/contrataci%C3%B3n
+
+## Rango salarial
+
+Entre $XXXX y $XXXX dependiendo de la experiencia.
+
+## ¿Cómo aplicar?
+
+Por favor leé el siguiente documento: https://github.com/ManatiCR/manati-kb/wiki/C%C3%B3mo-aplicar-a-una-vacante
 
 ## ¿Quiénes somos?
 
@@ -80,15 +91,3 @@ Creemos que el talento humano es el recurso más valioso que poseemos; por ende,
 - Utilizamos Software Libre y pretendemos que eso se mantenga así. Apoyamos las comunidades que utilizan Software Libre y activamente promovemos su uso. Como empresa, apoyamos a organizaciones a la implementación de tecnologías abiertas, como el caso de INCAE, IICA y el Instituto Tecnológico de Costa Rica. Coorganizamos Drupal Camp Costa Rica y la Comunidad de Drupal Costa Rica.
 - 15% de descuento en el gimnasio Wellness Studio. Como parte de los beneficios de la Comunidad Impactico.
 - Tarde de contribuciones bimensual (dedicamos medio día de tiempo de todo el equipo para contribuir a proyectos Open Source cada dos meses https://medium.com/manati-web-agency/lets-improve-our-tools-9669e58ca443)
-
-## Proceso de contratación
-
-Nos encanta el software y el conocimiento libres; tanto así, que nuestro proceso de contratación está documentado: https://github.com/ManatiCR/manati-kb/wiki/contrataci%C3%B3n
-
-## Rango salarial
-
-Entre $XXXX y $XXXX dependiendo de la experiencia.
-
-## ¿Cómo aplicar?
-
-Por favor leé el siguiente documento: https://github.com/ManatiCR/manati-kb/wiki/C%C3%B3mo-aplicar-a-una-vacante
