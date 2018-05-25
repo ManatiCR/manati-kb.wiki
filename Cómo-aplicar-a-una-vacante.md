@@ -1,4 +1,4 @@
-Una vez que has decidido que te interesa aplicar a una vacante; debés enviar un correo con la información solicitada a info@estudiomanati.com 
+Una vez que has decidido que te interesa aplicar a una vacante; debés enviar un correo con la información solicitada a reclutamiento@estudiomanati.com 
 
 Asunto del correo: Aplicación a la vacante <título-de-vacante>
 
