@@ -11,6 +11,13 @@ Este proyecto varía de acuerdo con la vacante, pero un ejemplo podría ser:
 - Crear un bloque donde se imprima el formulario. 
 - Colocar este bloque en el tipo de contenido blog.
 
+Otro posible ejemplo, podría ser:
+- Crear un proyecto con Symfony 4
+- Configurar EasyAdminBundle
+- Configurar FOSUserBundle
+- Crear Entidades Job Listing (id, title, description, level, type, resumes) y Resume (id, name, file(pdf))
+- Configurar un EventListener para el evento PostPersist del JobListing y si se agrega un resume nuevo, enviar un correo de notificación a info@example.com con la info del resume (sin el archivo).
+
 Esta persona será el único miembro de este proyecto, pero podrá contactar a las personas que considere necesarias para obtener la información o ayuda que necesite. Cada persona del equipo que sea contactada, deberá proveer una pequeña evaluación del candidato.
 
 Al finalizar el mini-proyecto, se le pedirá al candidato que le muestre el resultado en una llamada y que haga un pequeño resumen del proyecto donde indique al menos lo siguiente:
