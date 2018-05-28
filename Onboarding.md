@@ -1,0 +1,1 @@
+Cuando un nuevo miembro ingresa al equipo, se deben seguir una serie de procedimientos que se documentan a continuación.
