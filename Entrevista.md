@@ -9,7 +9,7 @@ La entrevista se divide en estos momentos:
 ### Para el entrevistador:
 - Recuerde que inevitablemente hay una relación de poder durante la entrevista. Por favor recuerde siempre ser considerado ante este aspecto. Sea tan empático y amigable como le sea posible. Siempre ajusta las expectativas del candidato y trate de hacer que se sienta cómodo.
 - La comunicación siempre es difícil; no espere respuestas perfectas.
-- Haga una lista de los temas a conversar durante la entrevista. Cuando esté entrevistando; valore estos temas de 1 a 5 (siendo 5 el mayor puntaje posible para este rubro). Trate de que todos los candidatos tengan la misma cantidad de puntos para que este tema sea balanceado.
+- Haga una lista de los temas a conversar durante la entrevista. Cuando esté entrevistando; valore estos temas de 1 a 5 (siendo 5 el mayor puntaje posible para este rubro). Trate de que todos los candidatos tengan la misma cantidad de puntos para que este tema sea balanceado. [Ver ejemplo](https://docs.google.com/spreadsheets/d/1wrX4oBpsNiB3utbjLuG5m5MF6r618V9ELUw7FcCKK8Y/edit)
 - La entrevista no es nunca un momento para averiguar de conocimientos que la persona puede googlear.
 - Por favor pregunte acerca de soft skills.
 - Siempre permita que el candidato haga preguntas al final de la entrevista
