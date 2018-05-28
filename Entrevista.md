@@ -16,10 +16,10 @@ La entrevista se divide en estos momentos:
 - Si es una vacante de desarrollador; el candidato envió una muestra de trabajo reciente. Use esto para dirigir una parte de la conversación durante la entrevista
 - Tenga presente que debe identificar Red Flags (cosas que harían inviable a esta persona para el equipo) y Yellow Flags (cosas que disminuyen la viabilidad de esta persona para el equipo) y anotarlas. [Ejemplos de Red y Yellow Flags (sólo acceso interno)](https://docs.google.com/document/d/1s5Xd4gBGFqlo57BY2aV-QHwUgrZF5VYvtLRJXT0FV9A/edit)
 - Incluya preguntas STAR (Situation-Task-Action-Result). Estas son de la forma "Contame de alguna situación en la que...". Se espera que la respuesta incluya los componentes de STAR. Trate de que las respuestas sean tan concretas como sea posible. Aparte de la puntuación para cada respuesta (de 1 a 5 según lo visto antes), ponga atención a lo siguiente:
--- ¿Qué subrayó el candidato como importante?
--- ¿Se explicó claramente? ¿Contó bien la historia?
--- ¿Hubo un resultado o quedó sin terminar? ¿Está la historia aún en proceso?
--- ¿El resultado se pudo medir de alguna forma? ¿Había una expectativa al inicio? ¿Se validó al final?
+  - ¿Qué subrayó el candidato como importante?
+  - ¿Se explicó claramente? ¿Contó bien la historia?
+  - ¿Hubo un resultado o quedó sin terminar? ¿Está la historia aún en proceso?
+  - ¿El resultado se pudo medir de alguna forma? ¿Había una expectativa al inicio? ¿Se validó al final?
 Vea más información al respecto en https://about.gitlab.com/handbook/hiring/interviewing/#candidate-performance-evaluation 
 
 - Trate de obtener su propia opinión al final de la entrevista: ¿le gustaría trabajar con esta persona?
