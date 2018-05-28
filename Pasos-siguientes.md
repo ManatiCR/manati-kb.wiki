@@ -2,7 +2,7 @@ Una vez decidido en Manatí quien (o quienes) son el fit ideal para el equipo; s
 
 Además, se le debe indicar, que previo a formalizar el contrato, tendrá 20 ó 40 horas pagadas a prueba con la empresa para realizar un pequeño proyecto. Al iniciar esto, se le debe dar acceso al Slack de la empresa y los recursos necesarios para que pueda comunicarse con cualquier miembro del equipo que necesite.
 
-Este proyecto varía de acuerdo con el rol que se esté contratando, pero un ejemplo podría ser:
+Este proyecto varía de acuerdo con la vacante, pero un ejemplo podría ser:
 - Generar un proyecto con humpback
 - Crear un tipo de contenido Blog con un listado de campos
 - Configurar el despliegue del tipo de contenido
