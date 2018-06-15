@@ -6,5 +6,6 @@
 - [Manejando Pull Requests](manejando-prs)
 - [Manejo de contraseñas](manejo-contrasenas)
 - [Política de cifrado](politica-cifrado)
+- [Registro de tiempo en Harvest](registro-tiempo-harvest)
 - [Contratación](contratación)
 - [Onboarding](onboarding)
