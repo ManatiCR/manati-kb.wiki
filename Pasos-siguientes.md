@@ -38,7 +38,9 @@ Este proyecto varía de acuerdo con la vacante, pero algunos ejemplos podrían s
 - Homepage
 - View de un artículo
 - Listado de artículos
-- Se incluye algún componente sencillo de JS (tabs, slider, accordion) para el proyecto.
+- Se incluye algún componente sencillo de JS Vanilla (tabs, slider, accordion) para el proyecto.
+
+Para todos los casos se le da un repositorio en github inicial.
 
 Esta persona será el único miembro de este proyecto, pero podrá contactar a las personas que considere necesarias para obtener la información o ayuda que necesite. Cada persona del equipo que sea contactada, deberá proveer una pequeña evaluación del candidato.
 
@@ -47,6 +49,8 @@ Al finalizar el mini-proyecto, se le pedirá al candidato que le muestre el resu
 - Proceso de implementación de la solución
 - Dificultades y retos del problema
 - Posibles puntos de mejora del proyecto
+
+Debe entregar aparte de lo anterior, un Pull Request en el repositorio que se le dio inicialmente.
 
 
 Este último paso (mini-proyecto) se hace solamente con los candidatos que ya estarían listos para ingresar al equipo. Si después del proceso uno de los candidatos no se considera un fit para el equipo, se debe continuar con el siguiente en la lista (en caso de que haya).
