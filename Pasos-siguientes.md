@@ -2,8 +2,11 @@ Una vez decidido en Manatí quien (o quienes) son el fit ideal para el equipo; s
 
 Además, se le debe indicar, que previo a formalizar el contrato, tendrá 20 ó 40 horas pagadas a prueba con la empresa para realizar un pequeño proyecto. Al iniciar esto, se le debe dar acceso al Slack de la empresa y los recursos necesarios para que pueda comunicarse con cualquier miembro del equipo que necesite.
 
-Este proyecto varía de acuerdo con la vacante, pero un ejemplo podría ser:
-- Generar un proyecto con humpback
+Este proyecto varía de acuerdo con la vacante, pero algunos ejemplos podrían ser:
+
+### Drupal Backend Developer
+
+- Instalar un Drupal
 - Crear un tipo de contenido Blog con un listado de campos
 - Configurar el despliegue del tipo de contenido
 - Crear un tipo de contenido Subscripción al blog (Campos: Nombre, Email)
@@ -11,12 +14,31 @@ Este proyecto varía de acuerdo con la vacante, pero un ejemplo podría ser:
 - Crear un bloque donde se imprima el formulario. 
 - Colocar este bloque en el tipo de contenido blog.
 
-Otro posible ejemplo, podría ser:
+### Backend Developer
+
 - Crear un proyecto con Symfony 4
 - Configurar EasyAdminBundle
 - Configurar FOSUserBundle
 - Crear Entidades Job Listing (id, title, description, level, type, resumes) y Resume (id, name, file(pdf))
 - Configurar un EventListener para el evento PostPersist del JobListing y si se agrega un resume nuevo, enviar un correo de notificación a info@example.com con la info del resume (sin el archivo).
+
+### Drupal Frontend Developer
+
+- A partir de un codebase (que incluye un tema inicial) y un codebase
+- Theming del full view de un node
+- Theming de una vista de listado de nodos
+
+### Drupal Frontend Developer
+
+- A partir de un codebase (que incluye un tema inicial) y un codebase
+- Theming de un homepage con los componentes (todos o algunos) previamente construidos
+
+### Frontend Developer
+
+- Homepage
+- View de un artículo
+- Listado de artículos
+- Se incluye algún componente sencillo de JS (tabs, slider, accordion) para el proyecto.
 
 Esta persona será el único miembro de este proyecto, pero podrá contactar a las personas que considere necesarias para obtener la información o ayuda que necesite. Cada persona del equipo que sea contactada, deberá proveer una pequeña evaluación del candidato.
 
