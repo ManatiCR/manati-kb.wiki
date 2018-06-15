@@ -4,8 +4,8 @@ Asunto del correo: Aplicación a la vacante <título-de-vacante>
 
 Cuerpo del correo:
 - Datos personales básicos (nombre, número de cédula)
-- Enlaces a blogs o sitios personales, redes sociales, perfiles de Github, Drupal.org y cualquier otro que querás compartir
 - En 150 caracteres o menos contanos qué te hace único. Por favor sé creativo y tratá de contarnos algo que definitivamente llame nuestra atención.
+- Opcional: Enlaces a blogs o sitios personales, redes sociales, perfiles de Github, Drupal.org y cualquier otro que querás compartir
 - Deseado: 2 referencias académicas o de trabajos anteriores
 
 Adjuntar:
