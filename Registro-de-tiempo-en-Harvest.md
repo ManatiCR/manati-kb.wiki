@@ -41,3 +41,20 @@
     1. **Herramientas Internas**: Proyectos para herramientas que utilizamos para nosotros o que son contribuidas
        a la comunidad.
     1. **R&D Chatbot Experiments**: Proyecto de implementación de chatbots.
+
+## Tareas definidas
+
+Este es nuestro baseline. Pero dependiendo del proyecto las tareas pueden cambiar.
+
+**PO**: Trabajo del Product Owner
+**PM**: Trabajo del Project Manager/Scrum Master
+**UX Design**: Diseño de experiencia de Usuario
+**UX Research**: Desarrollo de experimentación
+**Visual Design**: Diseño visual
+**Backend Development**: Desarrollo Backend
+**Frontend Development**: Desarrollo Frontend
+
+## Tareas Non-Billable
+
+Non-billable: Hay 2 tipos de tareas. y categorías de Unbillable :Se pueden crear tareas de este tipo, trabajo donado, etc. Se les comunica.
+
