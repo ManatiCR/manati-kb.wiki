@@ -6,3 +6,4 @@ Hemos podido ver que gran parte de este tema se logra con sólo tenerlo presente
 
 - [Herramientas](Herramientas-Accesibilidad)
 - [Draft de investigación (sólo acceso interno)](https://docs.google.com/spreadsheets/d/1h0kMUbygNf1SEaZM67_vujyhjpWPeNhVKVnF18izW6s/edit#gid=0)
+- [Navegación Accesible](Navegacion-Accesible)
