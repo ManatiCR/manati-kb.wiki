@@ -67,6 +67,11 @@ Tipo: Gestión de proyectos
 
 Acceso: Cuenta personal de cada miembro del equipo
 
+## Trello
+Tipo: Gestión de proyectos
+
+Acceso: Cuenta personal de cada miembro del equipo
+
 ## Namecheap
 Tipo: Hosting DNS
 
