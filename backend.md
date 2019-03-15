@@ -8,5 +8,4 @@ Acá debe ir documentada toda la magia y brujería de backend aprendida  durante
 
 - [Configuración de xDebug en Máquinas Virtuales](Configuración-de-xDebug-en-Máquinas-Virtuales)
 - [Creación de dominios como subcarpetas de a2hosting](Creación-de-dominios-como-subcarpetas-de-a2hosting)
-
-FALTA MIGRAR!!!
+- [Documentación de settings.php](Settings-php-documentation)
